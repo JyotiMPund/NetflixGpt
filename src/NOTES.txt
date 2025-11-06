@@ -1,0 +1,3 @@
+HMR:
+HMR (Hot Module Replacement) is a development feature that allows React (or other frontend apps) 
+to update modules instantly in the browser — without reloading the entire page.
